@@ -25,8 +25,8 @@ modules:
   - name: tidal-hifi
     buildsystem: simple
     build-commands:
-      - chmod +x tidal-hifi-9.0.1.AppImage
-      - ./tidal-hifi-9.0.1.AppImage --appimage-extract
+      - chmod +x tidal-hifi-9.1.0.AppImage
+      - ./tidal-hifi-9.1.0.AppImage --appimage-extract
 
       - install -dm755 "${FLATPAK_DEST}/bin" "${FLATPAK_DEST}/lib/tidal-hifi"
       - cp -r squashfs-root/* "${FLATPAK_DEST}/lib/tidal-hifi"
@@ -42,8 +42,8 @@ modules:
       - patch-electron-desktop-filename ${FLATPAK_DEST}/lib/tidal-hifi/resources/app.asar
     sources:
       - type: file
-        url: https://github.com/Mastermindzh/tidal-hifi/releases/download/9.0.1/tidal-hifi-9.0.1.AppImage
-        sha256: b6457d6d08c4011f9aeb7712683292ff489b71c329b1c9cd410ac9605bbbb2b8
+        url: https://github.com/Mastermindzh/tidal-hifi/releases/download/9.1.0/tidal-hifi-9.1.0.AppImage
+        sha256: 17ce7de8ad1b0b75c6a7e95632d8442b8a5c94ed62b0b562a276cff202644a99
       - type: file
         path: com.mastermindzh.tidal-hifi.metainfo.xml
       - type: file

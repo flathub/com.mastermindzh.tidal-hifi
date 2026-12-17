@@ -46,6 +46,12 @@
   </screenshots>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="9.1.0" date="2026-12-17">
+      <description>
+        <p>Discord compact status cycling, live theme reloading, Flatpak media keys fix and GNOME
+          Shell MPRIS freeze fix.</p>
+      </description>
+    </release>
     <release version="9.0.1" date="2026-11-02">
       <description>
         <p>Small bugfix to make sure queue is shown when the custom titlebar is used.</p>
